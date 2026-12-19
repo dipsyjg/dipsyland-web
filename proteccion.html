@@ -32,14 +32,15 @@
   <h3 id="la-cupula-y-su-cuota">La cúpula y su cuota</h3>
   <p>Cada terreno tiene una <b>cúpula con vida</b>. Tú eliges su nivel en <code>/cupula</code>, y se paga <b>cada día</b> según el nivel y la superficie total de tus terrenos.</p>
   <table style="break-inside:avoid">
-    <tr><th>Nivel</th><th class="n">Vida</th><th class="n">Dips por bloque al día</th></tr>
-    <tr><td><b>1 · Madera</b></td><td class="n">2.000</td><td class="n">0,5</td></tr>
-    <tr><td><b>2 · Piedra</b></td><td class="n">6.000</td><td class="n">1</td></tr>
-    <tr><td><b>3 · Hierro</b></td><td class="n">15.000</td><td class="n">2</td></tr>
-    <tr><td><b>4 · Diamante</b></td><td class="n">40.000</td><td class="n">4</td></tr>
-    <tr><td><b>5 · Obsidiana</b></td><td class="n">100.000</td><td class="n">7</td></tr>
+    <tr><th>Nivel</th><th class="n">Vida</th><th class="n">Mejora (una vez)</th><th class="n">Dips por bloque al día</th></tr>
+    <tr><td><b>1 · Madera</b></td><td class="n">2.000</td><td class="n">gratis</td><td class="n">0,5</td></tr>
+    <tr><td><b>2 · Piedra</b></td><td class="n">6.000</td><td class="n">8.000 Dips</td><td class="n">1,5</td></tr>
+    <tr><td><b>3 · Hierro</b></td><td class="n">15.000</td><td class="n">30.000 Dips</td><td class="n">3,5</td></tr>
+    <tr><td><b>4 · Diamante</b></td><td class="n">40.000</td><td class="n">100.000 Dips</td><td class="n">7</td></tr>
+    <tr><td><b>5 · Obsidiana</b></td><td class="n">100.000</td><td class="n">300.000 Dips</td><td class="n">12</td></tr>
   </table></div>
   <ul class="dots">
+    <li><b>Subir de nivel se compra una sola vez</b> con Dips de tu bolsillo (si saltas niveles, se suman). Si bajas y vuelves a subir, no pagas otra vez.</li>
     <li><b>Hasta 150 bloques, la cúpula de Madera es gratis.</b> Una casa pequeña no paga nada.</li>
     <li>Cuanto más terreno tienes, más cara sale cada bloque, y más vida tiene la cúpula de un terreno grande (hasta cuatro veces).</li>
     <li>La cuota sale de un <b>saldo a favor</b> que dejas pagado en <code>/cupula</code>: hasta 30 días por adelantado. Se cobra sola aunque no entres.</li>
@@ -50,6 +51,7 @@
   <ul class="dots">
     <li>Si llega a cero, el terreno queda <b>abierto 5 minutos</b>: se puede romper, construir y abrir cofres. Después vuelve entera y no se puede atacar en 24 horas.</li>
     <li>Tras un minuto sin golpes, la cúpula se cura sola.</li>
+    <li>Hay dos encantamientos de asalto, en libros de la tienda: <b>Ariete</b> (+50 % de daño a cúpulas por nivel, hasta III) y <b>Brecha</b> (el terreno queda abierto 2 minutos más por nivel, hasta II; cuenta el de quien da el último golpe).</li>
     <li>Si no hay nadie de la casa conectado, cada golpe hace <b>diez veces menos</b>. Desconectarse en pleno ataque no cuenta.</li>
     <li>No hay protección de novato: cualquier terreno se puede atacar desde el primer día.</li>
   </ul>
