@@ -4,7 +4,7 @@
 <link rel="canonical" href="https://dipsyland.xyz/clanes.html"><meta property="og:title" content="Clanes · Guía de Dipsyland"><meta property="og:description" content="Hasta diez jugadores, de la raza que quieran, con banco común, terrenos compartidos y permisos persona por persona."><meta property="og:type" content="website"><meta property="og:url" content="https://dipsyland.xyz/clanes.html">
 <link rel="stylesheet" href="estilo.css"></head><body>
 <div class="top"><div class="in"><a class="logo" href="./">DIPSYLAND</a><span>Guía del servidor</span><button class="ip" data-copy="play.dipsyland.xyz" title="Copiar la dirección">play.dipsyland.xyz</button></div></div>
-<div class="wrap"><nav class="side"><b>Guía</b><a href="bienvenida.html">1. Bienvenida</a><a href="primeros-pasos.html">2. Primeros pasos</a><a href="razas.html">3. Razas</a><a href="trabajos.html">4. Trabajos</a><a href="dinero.html">5. Dinero</a><a href="peligros.html">6. Peligros</a><a href="muerte.html">7. Si mueres</a><a href="proteccion.html">8. Protección</a><a href="clanes.html" class="on">9. Clanes</a><div class="sub"><a href="#permisos-uno-por-uno">Permisos, uno por uno</a><a href="#banco-y-terrenos">Banco y terrenos</a><a href="#tu-historial-y-tu-titulo">Tu historial y tu título</a></div><a href="rangos.html">10. Rangos</a><a href="tienda.html">11. Tienda</a><a href="primera-semana.html">12. Primera semana</a><a href="comandos.html">13. Comandos</a></nav><main>
+<div class="wrap"><nav class="side"><b>Guía</b><a href="bienvenida.html">1. Bienvenida</a><a href="primeros-pasos.html">2. Primeros pasos</a><a href="razas.html">3. Razas</a><a href="trabajos.html">4. Trabajos</a><a href="dinero.html">5. Dinero</a><a href="peligros.html">6. Peligros</a><a href="muerte.html">7. Si mueres</a><a href="proteccion.html">8. Protección</a><a href="clanes.html" class="on">9. Clanes</a><div class="sub"><a href="#permisos-uno-por-uno">Permisos, uno por uno</a><a href="#banco-y-terrenos">Banco y terrenos</a><a href="#tu-historial-y-tu-titulo">Tu historial y tu título</a><a href="#guerras-de-clanes">Guerras de clanes</a></div><a href="rangos.html">10. Rangos</a><a href="tienda.html">11. Tienda</a><a href="primera-semana.html">12. Primera semana</a><a href="comandos.html">13. Comandos</a></nav><main>
 <div class="crumbs"><a href="./">Inicio</a> › Guía › Clanes</div>
 <h1>Clanes</h1><p class="intro">Hasta diez jugadores, de la raza que quieran, con banco común, terrenos compartidos y permisos persona por persona.</p>
 
@@ -28,6 +28,14 @@
   <p>El clan guarda cuánto tiempo llevas dentro, las horas jugadas, lo aportado al banco, lo que has matado, los bloques que has picado y lo que has caminado. Con eso se calcula tu título:</p>
   <p><b>Nuevo</b> (0 puntos) → <b>Miembro</b> (150) → <b>Veterano</b> (1.500) → <b>Comandante</b> (6.000).</p>
   <p>Lo que saques del banco se descuenta de lo que aportaste, así que meter y sacar lo mismo no sube de título.</p>
+  <h3 id="guerras-de-clanes">Guerras de clanes</h3>
+  <p>El líder reta a otro clan con <code>/clan guerra &lt;clan&gt; &lt;apuesta&gt;</code> y el otro líder responde con <code>/clan guerra aceptar</code> o <code>rechazar</code>. Nadie entra en guerra sin aceptar.</p>
+  <ul class="dots">
+    <li>Cada clan pone la apuesta desde su banco (mínimo 5.000 Dips). El ganador se lleva las dos.</li>
+    <li>Dura <b>48 horas</b>. Cada baja a un miembro del clan enemigo es un punto; matar otra vez al mismo jugador antes de 5 minutos no puntúa.</li>
+    <li>Si hay empate, cada clan recupera lo suyo. El líder puede rendirse con <code>/clan guerra rendirse</code> (pierde la apuesta).</li>
+    <li>El marcador se ve en <code>/clan</code>, en la espada de arriba a la derecha.</li>
+  </ul>
 
 
 <div class="pager"><a href="proteccion.html">← Protección</a><a href="rangos.html">Rangos →</a></div></main></div><footer>Dipsyland · servidor de Minecraft survival RPG · <b>play.dipsyland.xyz</b> · <a href="Dipsyland-Guia-del-jugador-nuevo.pdf">Descargar la guía en PDF</a><br>Servidor no oficial de Minecraft. No está aprobado por Mojang ni Microsoft, ni asociado con ellos.</footer><script>document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>{navigator.clipboard&&navigator.clipboard.writeText(b.dataset.copy);const t=b.textContent;b.textContent='Copiada';setTimeout(()=>b.textContent=t,1400)}));</script></body></html>
