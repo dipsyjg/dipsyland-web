@@ -32,7 +32,7 @@ ul.dots{padding-left:1.2em}ul.dots li{margin-bottom:5px}
 .tw{overflow-x:auto;margin:12px 0 20px}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.4;background:#fff}
 th{text-align:left;background:var(--gd);color:#fff;padding:8px 10px;font-size:12.5px;letter-spacing:.05em;text-transform:uppercase}
 td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}tr:nth-child(even) td{background:#f7faf3}
-td.n,th.n{text-align:right;white-space:nowrap}.good{color:#1f6b2a}.bad{color:#b03a10}
+td.n,th.n{text-align:right;white-space:nowrap}th.n{white-space:normal;vertical-align:bottom}.good{color:#1f6b2a}.bad{color:#b03a10}
 .score{font:14px/1.6 Consolas,monospace;background:#1b1f1a;color:#e9efe2;padding:14px 18px;min-width:230px}.score .t{color:#ffd24a;font-weight:700;text-align:center}
 .two{display:flex;gap:26px;align-items:flex-start;flex-wrap:wrap}.two>div:last-child{flex:1;min-width:240px}.small{font-size:14px;color:var(--mut)}
 .pager{display:flex;justify-content:space-between;gap:12px;margin-top:44px;border-top:1px solid var(--line);padding-top:18px;font-size:15px}
